@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@xyflow/react": "^12.10.2",
-    "axios": "1.20.0",
+    "axios": "1.22.0",
     "clsx": "^2.1.1",
     "lucide-react": "^1.8.0",
     "react": "^19.2.4",
